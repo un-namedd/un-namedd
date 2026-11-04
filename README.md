@@ -26,7 +26,6 @@
 ```yaml
 omar_rihani:
   role: "Student"
-  highschool graduation: "Expected June 2026"
   location: "Ontario, Canada"
 
   focus:
@@ -125,7 +124,6 @@ I care about doing things properly, learning fast, and leaving good results behi
 
 ## `goals_2026.md`
 
-- Graduate high school strong.
 - Keep improving my web development skills.
 - Build more real projects that reflect my progress.
 - Grow my client-facing experience through quality work and professionalism.
