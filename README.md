@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=7B59EB&center=true&vCenter=true&width=900&lines=Grade+12+Student+in+Ontario;Building+my+skills+through+real+work+and+projects;Car+detailing+%E2%80%A2+Web+development+%E2%80%A2+Community+support;Focused+on+learning%2C+improving%2C+and+creating+value" alt="Typing headline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=7B59EB&center=true&vCenter=true&width=900&lines=Student+in+Ontario;Building+my+skills+through+real+work+and+projects;Car+detailing+%E2%80%A2+Web+development+%E2%80%A2+Community+support;Focused+on+learning%2C+improving%2C+and+creating+value" alt="Typing headline" />
 </p>
 
 <p align="center">
   <a href="https://github.com/un-namedd"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/omar-rihani-aa48933aa/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:omar.rihani@icloud.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://flamios.vercel.app"><img alt="Dashboard" src="https://img.shields.io/badge/Dashboard-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://voktera.com"><img alt="Dashboard" src="https://img.shields.io/badge/Dashboard-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ omar_rihani:
 
   currently:
     building:
-      - "Flamios personal website"
+      - "voktera"
       - "hands-on experience through self-employed detailing"
     learning:
       - "front-end development"
@@ -108,7 +108,7 @@ I care about doing things properly, learning fast, and leaving good results behi
 - Maintained a professional attitude, respected client property, and aimed to deliver high-quality results.
 - Built 2 years of hands-on detailing experience through regular practice and repeat work.
 
-### Web Developer (Personal Project) — Flamios
+### Web Developer (Personal Project) — Voktera
 **2025 - Present**
 - Built and deployed a personal website independently to establish an online presence.
 - Planned and implemented the site structure, navigation, and visual design.
@@ -137,7 +137,7 @@ I care about doing things properly, learning fast, and leaving good results behi
 
 | Project | Description | Tools |
 |---|---|---|
-| Flamios | Personal website built to create an online presence and showcase initiative. | HTML, CSS, JavaScript, Vercel |
+| Voktera | Personal website built to create an online presence and showcase initiative. | HTML, CSS, JavaScript, Vercel |
 | Car Detailing Work | Real-world detailing experience with interior and exterior cleaning for repeat clients. | Service skills, communication, attention to detail |
 | Community Support | Volunteer work supporting library programming and public-facing event activities. | Teamwork, organization, responsibility |
 
